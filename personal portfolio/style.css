@@ -1,0 +1,228 @@
+/* Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Page background and default text color */
+body {
+    background-color: rgb(0, 0, 33);
+    color: white;
+}
+
+/* Navigation bar styling */
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+    background-color: rgb(18, 18, 62);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    list-style: none;
+    margin: 0 23px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover {
+    color: rgb(159, 127, 24);
+    font-size: 1.2rem;
+}
+
+/* Section divider styling for content separation */
+main hr,
+.section-divider {
+    border: 0;
+    background: rgb(118, 23, 91);
+    height: 1.2px;
+    margin: 84px 0;
+}
+
+.left {
+    font-size: 1.5rem;
+}
+
+/* Hero section layout with text and image columns */
+.firstSection {
+    display: flex;
+    justify-content: space-around;
+    margin: 125px 0;
+}
+
+.firstSection>div {
+    width: 30%;
+}
+
+.leftSection {
+    font-size: 3.5rem;
+    margin: 70px;
+}
+
+.leftSection .btn {
+    padding: 12px;
+    background: #1e2255;
+    color: white;
+    border: 2px solid white;
+    border-radius: 6px;
+    font-size: 20px;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.buttons {
+    margin-top: 16px;
+    display: flex;
+    gap: 12px;
+}
+
+.rightSection {
+    background-color: grey;
+}
+
+.profile-img {
+    width: 100%;
+    display: block;
+}
+
+.purple {
+    color: rgb(177, 18, 100);
+}
+
+.text-gray {
+    color: gray;
+}
+
+#element {
+    color: rgb(177, 18, 100);
+}
+
+.secondSection {
+    max-width: 80vw;
+    margin: auto;
+    min-height: 80vh;
+    padding-bottom: 40px;
+}
+
+.secondSection h1 {
+    font-size: 1.9rem;
+}
+
+/* Skills section and education section spacing */
+.skill-section {
+    margin-top: 20px;
+}
+
+.education-section {
+    margin-top: 60px;
+}
+
+.box {
+    background: white;
+    width: 80vw;
+    height: 2px;
+}
+
+.timeline {
+    display: flex;
+    justify-content: space-between;
+    width: 80vw;
+    margin-top: 0;
+    position: relative;
+    top: -1px;
+}
+
+.vertical {
+    height: 93px;
+    width: 2px;
+    background: white;
+    margin: 0 40px;
+}
+
+.timeline-item {
+    width: 220px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.main-text {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+}
+
+.sub-text {
+    font-size: 0.9rem;
+    color: #d0d0d0;
+    margin-top: 4px;
+}
+
+.projects {
+    max-width: 80vw;
+    margin: 60px auto;
+    padding: 20px 0;
+}
+
+.projects h1 {
+    font-size: 1.9rem;
+    margin-bottom: 18px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.project-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 22px;
+    min-height: 220px;
+}
+
+.project-card h2 {
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+    color: white;
+}
+
+.project-card p {
+    color: #d0d0d0;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+/* Footer styling and layout */
+footer {
+    background-color: rgb(3, 3, 49);
+    height: 150px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 15px 60px;
+    align-items: center;
+}
+
+.footer ul {
+    list-style: none;
+}
+
+.footer-rights {
+    text-align: center;
+    color: gray;
+    padding: 70px 0;
+    width: 100%;
+}
